@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SaaS CRM Monorepo
 
 Full-stack CRM starter built with:
@@ -72,3 +73,6 @@ Seeded account:
 - `leads`
 - `tasks`
 - `pipeline`
+=======
+# sales-saas-crm
+>>>>>>> a4bc30630582df22f4d2f423bf2e43ecba2f653f
