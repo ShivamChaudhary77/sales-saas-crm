@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #f4efe6;
+  --bg-accent: #dbe7d3;
+  --panel: rgba(255, 255, 255, 0.72);
+  --panel-strong: rgba(255, 255, 255, 0.92);
+  --border: rgba(55, 73, 58, 0.14);
+  --ink: #173221;
+  --muted: #58705f;
+  --primary: #0f7b6c;
+  --primary-dark: #0a5f54;
+  --warning: #c7683d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(circle at top left, rgba(15, 123, 108, 0.14), transparent 34%),
+    radial-gradient(circle at bottom right, rgba(199, 104, 61, 0.12), transparent 28%),
+    linear-gradient(135deg, var(--bg), #fbf8f3 55%, var(--bg-accent));
+  color: var(--ink);
+  font-family: var(--font-body), sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+@layer components {
+  .panel {
+    border: 1px solid var(--border);
+    background: var(--panel);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 18px 60px rgba(27, 50, 34, 0.08);
+  }
+
+  .panel-strong {
+    border: 1px solid var(--border);
+    background: var(--panel-strong);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 24px 70px rgba(27, 50, 34, 0.1);
+  }
+}

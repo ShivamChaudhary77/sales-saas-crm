@@ -1,0 +1,8 @@
+
+> dev
+> nest start --watch
+
+[2J[3J[H[[90m1:42:30 am[0m] Starting compilation in watch mode...
+
+[[90m1:42:35 am[0m] Found 0 errors. Watching for file changes.
+

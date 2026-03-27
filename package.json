@@ -1,0 +1,19 @@
+{
+  "name": "saas-crm",
+  "private": true,
+  "packageManager": "npm@11.8.0",
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace @saas-crm/backend\" \"npm run dev --workspace @saas-crm/frontend\"",
+    "dev:backend": "npm run dev --workspace @saas-crm/backend",
+    "dev:frontend": "npm run dev --workspace @saas-crm/frontend",
+    "build": "npm run build --workspace @saas-crm/backend && npm run build --workspace @saas-crm/frontend",
+    "prisma:generate": "npm run prisma:generate --workspace @saas-crm/backend",
+    "prisma:migrate": "npm run prisma:migrate --workspace @saas-crm/backend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
